@@ -6,22 +6,9 @@
 
 - 🔭 I'm currently working on **a WebGIS stack projects**
 
-- 🌱 I'm currently learning **Django and typeScript**
-
-- 👯 I'm looking to collaborate on **open source project**
-
-- 🤝 I'm looking for help with **learning blockchain technologies**
+- 🌱 I'm currently learning **BLOCKCHAIN TECHNOLOGIES**
 
 - 💬 Ask me about **CYBER SECURITY AND WEB SECURITY**
-- Mission
-
-   To engineer software solutions that empower businesses, governments, and communities through intelligent systems, spatial technologies, and artificial intelligence.
-
-- Vision
-
-   To become a world-class Software Engineer creating innovative digital products that transform industries across Africa and beyond.--
-
-- ⚡ Fun fact **I am Digital marketing specialist**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
